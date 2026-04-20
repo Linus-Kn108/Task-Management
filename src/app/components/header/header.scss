@@ -1,0 +1,21 @@
+.site-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: grey;
+    height: 60px;
+    padding: 0.5rem;
+
+    .header-content {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 1rem;
+
+        .menu-icon {
+            height: 1rem;
+            width: 1rem;
+            cursor: pointer;
+        }
+    }
+}

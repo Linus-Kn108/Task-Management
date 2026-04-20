@@ -1,0 +1,15 @@
+<!--
+  SVG Sprite Sheet
+  =================
+  This file combines multiple individual SVG icons into a single resource.
+  Each icon is defined as a <symbol> with a unique ID and can be used in the
+  application with <use href="assets/sprites.svg#icon-id"></use>.
+-->
+
+<svg xmlns="http://www.w3.org/2000/svg" style="display: none;">
+
+    <symbol id="svg-menu" viewBox="0 -960 960 960">
+        <path d="M120-240v-80h720v80H120Zm0-200v-80h720v80H120Zm0-200v-80h720v80H120Z"/>
+    </symbol>
+
+</svg>
